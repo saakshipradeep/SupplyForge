@@ -1,0 +1,3 @@
+SupplyForge
+Independent synthetic industrial pump manufacturing case study. Upload app.py and requirements.txt to a GitHub repository and deploy app.py on Streamlit Community Cloud. Local: pip install -r requirements.txt; streamlit run app.py.
+Change the demand, supplier, overtime and launch controls. Compare baseline and scenario; inspect materials, capacity, value stream and validation tabs. Download the materials and schedule CSVs. All inputs are fictional; results are simulated, not real company savings. The model is deterministic and simplified; it does not optimize globally or predict actual delivery reliability. Launch uses existing BOM. VSM is a separate illustrative scenario. No external API or credentials required.
